@@ -9,7 +9,7 @@ Para quien quiere más FPS estables y menos tirones sin romper su PC. Windows 10
   <a href="https://github.com/jonatan238/MancoLab/releases/latest/download/MancoLab.exe"><img src="https://img.shields.io/badge/Descargar-MancoLab.exe-2ea44f?style=for-the-badge" alt="Descargar MancoLab"></a>
 </p>
 
-<p align="center"><a href="https://github.com/jonatan238/MancoLab/releases/latest">Todas las versiones y notas</a> · <a href="#preguntas-frecuentes">Preguntas frecuentes</a> · <a href="#english">English</a></p>
+<p align="center"><a href="https://github.com/jonatan238/MancoLab/releases/latest">Todas las versiones y notas</a> · <a href="https://discord.gg/pEgjnVzAg">Discord</a> · <a href="#preguntas-frecuentes">Preguntas frecuentes</a> · <a href="#english">English</a></p>
 
 ---
 
@@ -120,15 +120,24 @@ Sí. MancoLab detecta si es portátil y no te recomienda ajustes que gastan más
 **¿Algo anda peor después de optimizar?**
 Configuración → Dejar Windows como antes de MancoLab. Después puedes probar los ajustes de a uno con el Laboratorio.
 
-## Reportar un error
+## Comunidad y soporte
 
-Usa **Ayuda → Reportar un error** dentro de MancoLab: abre el formulario con tu versión y tu Windows ya completados y copia el registro de actividad para que lo pegues.
+- **Discord:** [discord.gg/pEgjnVzAg](https://discord.gg/pEgjnVzAg) para preguntas, resultados y novedades.
+- **Errores:** usa **Ayuda → Reportar un error** dentro de MancoLab. Abre el formulario con tu versión y tu Windows ya completados y copia el registro de actividad para que lo pegues. También puedes abrirlo directamente: [Nuevo reporte de error](https://github.com/jonatan238/MancoLab/issues/new?template=reporte-de-error.yml).
+- **Ideas y preguntas:** en [Discussions](https://github.com/jonatan238/MancoLab/discussions).
 
-También puedes abrirlo directamente: [Nuevo reporte de error](https://github.com/jonatan238/MancoLab/issues/new?template=reporte-de-error.yml).
+## Código fuente
 
-## Descargo de responsabilidad
+MancoLab es de código abierto: todo lo que hace está en este repositorio, escrito en PowerShell y WPF.
 
-MancoLab se ofrece gratis, tal cual, sin garantía. Cada cambio se puede revertir, pero lo usas bajo tu propia responsabilidad.
+- `MancoLab.ps1` y `src/`: la aplicación.
+- `tests/`: pruebas automáticas (`powershell -ExecutionPolicy Bypass -File tests\Run-Tests.ps1`). Simulan el registro y los servicios, así que no cambian nada en tu Windows.
+- `build/Build-MancoLab.ps1`: genera `MancoLab.exe` y su huella SHA-256.
+- Para abrirlo sin compilar: `Iniciar MancoLab.bat`.
+
+## Licencia
+
+[MIT](LICENSE): puedes usarlo, estudiarlo, modificarlo y compartirlo libremente, manteniendo el aviso de copyright. Se ofrece tal cual, sin garantía: cada cambio se puede revertir, pero lo usas bajo tu propia responsabilidad.
 
 ---
 
@@ -141,5 +150,6 @@ MancoLab se ofrece gratis, tal cual, sin garantía. Cada cambio se puede reverti
 - **Anti-cheat safe:** MancoLab never modifies game files, never reads or writes game memory, never injects into games and never closes anti-cheat processes.
 - **Privacy:** no telemetry. It only goes online to check for updates, for the network speed test you start, and for the optional AI assistant.
 - **Undo everything:** Settings → *Dejar Windows como antes de MancoLab*.
+- **Open source** under the [MIT license](LICENSE). Community: [Discord](https://discord.gg/pEgjnVzAg).
 
 The app is currently in Spanish.

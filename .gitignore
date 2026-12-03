@@ -1,0 +1,9 @@
+﻿# compilados y descargas
+MancoLab.exe
+MancoLab.exe.sha256
+MancoLab.exe.sig
+*.zip
+*.pdf
+# nunca subir claves de firma
+*firma*.xml
+*private*.xml
