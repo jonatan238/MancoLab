@@ -34,4 +34,4 @@ Requisitos: Windows 10 u 11 de 64 bits. No necesita instalar nada más.
 
 Comprobar en PowerShell: `Get-FileHash .\MancoLab.exe -Algorithm SHA256`
 
-Análisis en VirusTotal: ENLACE_VIRUSTOTAL
+Análisis en VirusTotal: [ver el informe](https://www.virustotal.com/gui/file/9c58e97ce90d43dfe42da461e974ce5b83180e337adf23e4d2828e9b86355ba7). Microsoft Defender, Kaspersky, ESET, Bitdefender, Norton y McAfee no detectan nada. Algunos motores marcan el archivo solo por detección automática (aprendizaje automático), algo habitual en programas nuevos sin firma digital.
