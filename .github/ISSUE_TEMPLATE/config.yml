@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Preguntas e ideas
+    url: https://github.com/jonatan238/MancoLab/discussions
+    about: Dudas de uso, ideas y resultados. Los errores van en «Reportar un error».

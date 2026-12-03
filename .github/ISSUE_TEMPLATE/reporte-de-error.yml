@@ -1,0 +1,49 @@
+name: Reportar un error
+description: Algo no funcionó como esperabas en MancoLab.
+title: "[Error] "
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Si abriste esto desde **MancoLab → Ayuda → Reportar un error**, la versión y Windows ya están completos y el registro de actividad está copiado: solo pégalo abajo.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de MancoLab
+      description: La ves en Configuración, abajo de todo.
+      placeholder: "2.11.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Versión de Windows
+      placeholder: "Windows 11 Pro 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: hice
+    attributes:
+      label: Qué hiciste
+      description: Los pasos, en orden. Por ejemplo, «Optimización → Rendimiento máximo → Aplicar».
+    validations:
+      required: true
+  - type: textarea
+    id: paso
+    attributes:
+      label: Qué pasó
+      description: Qué esperabas y qué pasó en realidad. Si hubo un mensaje de error, cópialo tal cual.
+    validations:
+      required: true
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Arrastra la imagen aquí.
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro
+      description: Lo copia MancoLab al pulsar «Reportar un error». También está en Configuración → Registro de actividad → Abrir archivo.
+      render: text
